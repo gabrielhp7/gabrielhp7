@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Gabriel Henrique Pedroso
 
-<!--
-**gabrielhp7/gabrielhp7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Data Science Student focused on Data Analysis & Process Optimization**  
+🔬 Background in **Biotechnology**  
+⚙️ Focused on applying **Data Analysis** to improve processes and operational efficiency  
 
-Here are some ideas to get you started:
+## 🚀 What I’m working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Developing data-driven solutions for industrial and maintenance scenarios (PCM), focused on efficiency, reliability and decision-making.
+
+* Analysis of work orders and maintenance data  
+* Process optimization using data  
+* Dashboards for decision-making  
+
+## 🧠 Tools & Skills
+
+* **SQL** → data querying, joins, aggregations and analysis  
+* **Power BI** → dashboards and business insights  
+* **Excel** → data analysis and organization  
+* **Analytical Thinking** → problem-solving and decision support  
+
+## 🎯 Goal
+
+To apply data analysis in real business environments, improving operational efficiency, reducing waste, and supporting strategic decision-making.
+
+## 📫 How to reach me
+
+* [LinkedIn](https://www.linkedin.com/in/gabriel-henrique-pedroso-046903384)  
+* [Email](mailto:investimentosghp@gmail.com)  
